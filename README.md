@@ -1,133 +1,110 @@
-# 👋 Hey, I'm Vanshika Khator!
+\<h1 align="center">Hi 👋, I'm Vanshika Khator\</h1>
 
-### 🤖 AI/ML Enthusiast | Generative AI Developer | Full Stack Developer
+\<h3 align="center">AI/ML & GenAI Enthusiast | Backend Developer | Open Source Contributor\</h3>
 
-🎓 **3rd Year B.Tech Student** in Information Technology at **Techno Main Salt Lake**
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=9B72CF&center=true&vCenter=true&width=650&lines=Exploring+AI%2FML+and+Generative+AI;Building+intelligent+and+impactful+solutions;Learning+by+building+and+contributing](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=9B72CF\&center=true\&vCenter=true\&width=650\&lines=Exploring+AI%2FML+and+Generative+AI;Building+intelligent+and+impactful+solutions;Learning+by+building+and+contributing)" alt="Typing SVG" /> \</p>
 
-🤖 Exploring **Artificial Intelligence, Machine Learning, Natural Language Processing and Generative AI**, with a passion for building intelligent applications that solve real-world problems.
-
-💻 I enjoy combining AI capabilities with full-stack development to transform innovative ideas into practical solutions.
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=vanshikakhator&label=Profile%20Views&color=9b72cf&style=flat](https://komarev.com/ghpvc/?username=vanshikakhator\&label=Profile%20Views\&color=9b72cf\&style=flat)" alt="Profile views" /> \</p>
 
 ---
 
-## 🧠 Tech Stack & Tools
+## 👩‍💻 About Me
 
-### ✨ Generative AI & LLMs
-
-\<p>
-\<img src="[https://cdn.simpleicons.org/langchain/1C3C3C](https://cdn.simpleicons.org/langchain/1C3C3C)" width="45" height="45" alt="LangChain" title="LangChain"/>
-\&nbsp;
-\<img src="[https://cdn.simpleicons.org/googlegemini/8E75B2](https://cdn.simpleicons.org/googlegemini/8E75B2)" width="45" height="45" alt="Gemini" title="Google Gemini"/>
-\&nbsp;
-\<img src="[https://cdn.simpleicons.org/huggingface/FFD21E](https://cdn.simpleicons.org/huggingface/FFD21E)" width="45" height="45" alt="Hugging Face" title="Hugging Face"/>
-\</p>
-
-`Generative AI` • `LLMs` • `Prompt Engineering` • `LangChain` • `Gemini API` • `LLM Applications`
-
-### 🧠 Machine Learning & Deep Learning
-
-\<p>
-\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg)" width="45" height="45" alt="Python" title="Python"/>
-\&nbsp;
-\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg)" width="45" height="45" alt="NumPy" title="NumPy"/>
-\&nbsp;
-\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg)" width="45" height="45" alt="Pandas" title="Pandas"/>
-\&nbsp;
-\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg)" width="45" height="45" alt="Matplotlib" title="Matplotlib"/>
-\&nbsp;
-\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg)" width="45" height="45" alt="Scikit-learn" title="Scikit-learn"/>
-\&nbsp;
-\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg)" width="45" height="45" alt="TensorFlow" title="TensorFlow"/>
-\</p>
-
-`Supervised Learning` • `Unsupervised Learning` • `Deep Learning` • `Model Evaluation` • `Feature Engineering`
-
-### 📝 Natural Language Processing
-
-`Text Preprocessing` • `Tokenization` • `Stemming` • `Lemmatization` • `Word Embeddings` • `Word2Vec` • `NLTK`
-
-### 🌐 Full Stack Development
-
-\<p>
-\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg)" width="45" height="45" alt="React" title="React"/>
-\&nbsp;
-\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg)" width="45" height="45" alt="Next.js" title="Next.js"/>
-\&nbsp;
-\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg)" width="45" height="45" alt="Node.js" title="Node.js"/>
-\&nbsp;
-\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg)" width="45" height="45" alt="Express" title="Express.js"/>
-\&nbsp;
-\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg)" width="45" height="45" alt="MongoDB" title="MongoDB"/>
-\&nbsp;
-\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg)" width="45" height="45" alt="Tailwind CSS" title="Tailwind CSS"/>
-\</p>
-
-### 💻 Programming Languages
-
-\<p>
-\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg)" width="45" height="45" alt="C++" title="C++"/>
-\&nbsp;
-\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg)" width="45" height="45" alt="Python" title="Python"/>
-\&nbsp;
-\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg)" width="45" height="45" alt="JavaScript" title="JavaScript"/>
-\</p>
-
-### 🛠️ Developer Tools
-
-\<p>
-\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg)" width="45" height="45" alt="Git" title="Git"/>
-\&nbsp;
-\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg)" width="45" height="45" alt="GitHub" title="GitHub"/>
-\&nbsp;
-\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg)" width="45" height="45" alt="VS Code" title="VS Code"/>
-\&nbsp;
-\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg)" width="45" height="45" alt="Jupyter" title="Jupyter"/>
-\&nbsp;
-\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg)" width="45" height="45" alt="Postman" title="Postman"/>
-\</p>
+- 🎓 Third-year **B.Tech Information Technology** student at **Techno Main Salt Lake**.
+- 🤖 Interested in **Artificial Intelligence, Machine Learning, NLP and Generative AI**.
+- 🧠 Exploring LLM applications, prompt engineering, LangChain and AI-powered workflows.
+- 💻 Experienced in building full-stack applications using the **MERN stack**.
+- 🌱 Currently exploring **Agentic AI and intelligent AI systems**.
+- 🌍 Active open-source contributor who enjoys collaborating and solving real-world problems.
 
 ---
 
-## 🚀 Areas of Interest
+## 🧠 Generative AI & LLMs
 
-- Generative AI & Large Language Models
-- AI Agents & Intelligent Applications
-- Machine Learning & Deep Learning
-- Natural Language Processing
-- AI-powered Full Stack Applications
-- Problem Solving & Data Structures
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge\&logo=chainlink\&logoColor=white)" alt="LangChain" />
+&#x20; \<img src="[https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge\&logo=googlegemini\&logoColor=white)" alt="Google Gemini" />
+&#x20; \<img src="[https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge\&logo=huggingface\&logoColor=black)" alt="Hugging Face" />
+&#x20; \<img src="[https://img.shields.io/badge/Prompt%20Engineering-6A5ACD?style=for-the-badge](https://img.shields.io/badge/Prompt%20Engineering-6A5ACD?style=for-the-badge)" alt="Prompt Engineering" />
+&#x20; \<img src="[https://img.shields.io/badge/LLM%20Applications-483D8B?style=for-the-badge](https://img.shields.io/badge/LLM%20Applications-483D8B?style=for-the-badge)" alt="LLM Applications" />
+\</p>
 
----
+## 📊 Machine Learning & Deep Learning
 
-## 🌱 Currently Exploring
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,sklearn,tensorflow,pytorch&perline=4](https://skillicons.dev/icons?i=python,sklearn,tensorflow,pytorch\&perline=4)" alt="Machine Learning technologies" />
+\</p>
 
-- Agentic AI & Autonomous Agents
-- Advanced LangChain Concepts
-- Retrieval-Augmented Generation (RAG)
-- Building Real-World LLM Applications
+- Supervised and Unsupervised Learning
+- Regression, Classification and Clustering
+- Feature Engineering and Model Evaluation
+- Neural Networks and Deep Learning
+- Data Analysis and Visualization
+
+## 📝 Natural Language Processing
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/NLTK-154F3C?style=for-the-badge](https://img.shields.io/badge/NLTK-154F3C?style=for-the-badge)" alt="NLTK" />
+&#x20; \<img src="[https://img.shields.io/badge/Word2Vec-4B8BBE?style=for-the-badge](https://img.shields.io/badge/Word2Vec-4B8BBE?style=for-the-badge)" alt="Word2Vec" />
+&#x20; \<img src="[https://img.shields.io/badge/Text%20Preprocessing-6A5ACD?style=for-the-badge](https://img.shields.io/badge/Text%20Preprocessing-6A5ACD?style=for-the-badge)" alt="Text Preprocessing" />
+&#x20; \<img src="[https://img.shields.io/badge/Text%20Vectorization-7952B3?style=for-the-badge](https://img.shields.io/badge/Text%20Vectorization-7952B3?style=for-the-badge)" alt="Text Vectorization" />
+\</p>
+
+## 🌐 Full Stack Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb,tailwind,fastapi&perline=7](https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb,tailwind,fastapi\&perline=7)" alt="Full Stack technologies" />
+\</p>
+
+## 💻 Programming Languages
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=cpp,python,js&perline=3](https://skillicons.dev/icons?i=cpp,python,js\&perline=3)" alt="Programming languages" />
+\</p>
+
+## 🛠️ Developer Tools
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,jupyter,vercel&perline=6](https://skillicons.dev/icons?i=git,github,vscode,postman,jupyter,vercel\&perline=6)" alt="Developer tools" />
+\</p>
 
 ---
 
 ## 🏆 Open Source & Achievements
 
-- **GirlScript Summer of Code 2025** – Contributor
-- **Hacktoberfest** – Super Contributor
-- **OS Connect India** – Top 20
-- **Open Odyssey 2.0** – Rank 6, Samarth TMSL
-- **Geekonix Curbrain BugHunt** – 1st Position
+- 🌟 **GirlScript Summer of Code 2025** — Contributor; 18 PRs merged, 91 points and Top 6.6%.
+- 🎃 **Hacktoberfest** — Super Contributor.
+- 🚀 **OS Connect India** — Top 20.
+- 🏅 **Open Odyssey 2.0 – Samarth TMSL** — Rank 6; 54+ PRs.
+- 🥇 **Geekonix Curbrain BugHunt** — 1st Position.
 
 ---
 
-## 📊 GitHub Overview
+## 📈 GitHub Overview
 
-\<p align="center"> \<img src="[https://github-readme-stats.vercel.app/api?username=vanshikakhator&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=vanshikakhator\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" alt="GitHub Stats"/> \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=vanshikakhator&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=vanshikakhator\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" alt="Top Languages"/> \</p>
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=vanshikakhator&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=vanshikakhator\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" alt="GitHub stats" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=vanshikakhator&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=vanshikakhator\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top languages" />
+\</p>
 
-\<p align="center"> \<img src="[https://streak-stats.demolab.com?user=vanshikakhator&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=vanshikakhator\&theme=tokyonight\&hide_border=true)" width="65%" alt="GitHub Streak"/> \</p>
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=vanshikakhator&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=vanshikakhator\&theme=tokyonight\&hide_border=true)" alt="GitHub streak" />
+\</p>
 
 ---
 
 ## 🤝 Let's Connect
 
-\<p align="center"> \<a href="[https://www.linkedin.com/in/vanshika-khator-764652320](https://www.linkedin.com/in/vanshika-khator-764652320)"> \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg)" width="42" height="42" alt="LinkedIn"/> \</a> \&nbsp;\&nbsp;\&nbsp;\&nbsp; \<a href="[https://github.com/vanshikakhator](https://github.com/vanshikakhator)"> \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg)" width="42" height="42" alt="GitHub"/> \</a> \</p>
+\<p align="center">
+&#x20; \<a href="[https://www.linkedin.com/in/vanshika-khator-764652320](https://www.linkedin.com/in/vanshika-khator-764652320)" target="\_blank">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
+&#x20; \</a>
+&#x20; \&nbsp;
+&#x20; \<a href="[https://github.com/vanshikakhator](https://github.com/vanshikakhator)" target="\_blank">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
+&#x20; \</a>
+\</p>
 
-\<p align="center"> \<i>"Building, learning, and exploring the possibilities of AI — one project at a time."\</i> \</p>
+\<p align="center">
+&#x20; \<i>Building, learning, contributing — one project at a time. ✨\</i>
+\</p>
