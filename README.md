@@ -30,7 +30,7 @@
 
 ## 📊 Machine Learning & NLP
 
-<img src="https://skillicons.dev/icons?i=python,sklearn,numpy,pandas&perline=3" alt="ML tools" />
+<img src="https://skillicons.dev/icons?i=python,sklearn,pandas,numpy&perline=4" alt="ML tools" />
 
 - Supervised & unsupervised learning (regression, classification, clustering)
 - Feature engineering and model evaluation
