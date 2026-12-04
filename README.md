@@ -30,7 +30,12 @@
 
 ## 📊 Machine Learning & NLP
 
-<img src="https://skillicons.dev/icons?i=python,sklearn,pandas,numpy&perline=4" alt="ML tools" />
+<img src="https://skillicons.dev/icons?i=python,sklearn,jupyter&perline=3" alt="ML tools" />
+
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+<img src="https://img.shields.io/badge/NLTK-154F3C?style=for-the-badge" alt="NLTK" />
+<img src="https://img.shields.io/badge/Word2Vec-4B8BBE?style=for-the-badge" alt="Word2Vec" />
 
 - Supervised & unsupervised learning (regression, classification, clustering)
 - Feature engineering and model evaluation
