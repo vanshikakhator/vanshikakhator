@@ -20,12 +20,13 @@
 ---
 
 ## 🧠 Generative AI & LLMs
-
+<p>
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
 <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
 <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
 <img src="https://img.shields.io/badge/Prompt%20Engineering-6A5ACD?style=for-the-badge" alt="Prompt Engineering" />
 <img src="https://img.shields.io/badge/LLM%20Applications-483D8B?style=for-the-badge" alt="LLM Applications" />
+</p>
 
 ## 📊 Machine Learning & NLP
 
@@ -42,7 +43,7 @@
 
 ## 💻 Languages & Tools
 
-<img src="https://skillicons.dev/icons?i=cpp,python,js,git,github,vscode,postman,jupyter,vercel&perline=9" alt="Languages and tools" />
+<img src="https://skillicons.dev/icons?i=cpp,python,js,git,github,vscode,postman,vercel&perline=9" alt="Languages and tools" />
 
 ---
 
